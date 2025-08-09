@@ -1,0 +1,191 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+html, body {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Poppins;
+  background-color: rgb(39, 38, 38);
+}
+
+.title {
+  color: rgb(219, 201, 164);
+  font-family: Poppins;
+  font-size: 30px;
+  text-align: center;
+}
+
+.App {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  background-color: rgb(39, 38, 38);
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 500px;
+  align-items: center;
+  transition: 0.5s;
+  gap: 20px;
+}
+
+.itemDeLista {
+  flex: 8;
+  background-color: rgb(62, 62, 62);
+  color: aliceblue;
+  padding: 12px;
+  border-radius: 5px;
+  list-style: none;
+  height: 45px;
+  border-style: none;
+  cursor: pointer;
+  margin: 3px;
+  transition: 0.3s;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.itemDeLista:hover {
+  scale: 1.09;
+  background-color: rgb(72, 72, 72);
+}
+
+.completed {
+  text-decoration: line-through;
+}
+
+.itemDeLista2 {
+  flex: 1;
+  background-color: rgb(62, 62, 62);
+  color: aliceblue;
+  padding: 12px;
+  border-radius: 5px;
+  list-style: none;
+  height: 45px;
+  border-style: none;
+  margin: 3px;
+  cursor: pointer;
+  transition: 0.3s ease-in;
+}
+
+.itemDeLista2:hover {
+  scale: 1.12;
+  background-color: rgb(72, 72, 72);
+}
+
+.listaDeTarefas {
+  display: flex;
+  width: 90%;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: rgb(163, 157, 149);
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  transition: gap 0.4s, background-color 0.5s;
+}
+li{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.container h1 {
+  margin-bottom: 10px;
+}
+
+.item{
+  display: flex;
+  width: 100%;
+  align-items: center;
+}
+
+.item.removendo {
+  opacity: 0;
+  margin: 0;
+  height: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.item {
+  transition: 
+    opacity 0.4s,
+    transform 0.4s,
+    margin 0.4s,
+    height 0.4s,
+    padding 0.4s;
+  height: 45px; /* igual ao seu padrão */
+  margin: 3px;
+  padding: 0 12px;
+}
+
+
+
+.add-tasks{
+  flex-direction: column !important;
+}
+
+.add-tasks input{
+  width: 95%;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  margin: 3px;
+  background-color: rgb(241, 238, 232);
+ }
+
+ .adcionar{
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  margin: 3px;
+  cursor: pointer;
+  background-color: rgb(85, 85, 85);
+  color: aliceblue;
+  transition: 0.2s ease-in;
+ }
+
+ .adcionar:hover{
+  scale: 1.06;
+  background-color: rgb(95, 95, 95);
+ }
+
+
+ .cxDetails{
+  color: rgb(76, 71, 61);
+ }
+
+ .containerTitle {
+  display: flex;
+  flex-direction: space-between;
+}
+
+.botaoSair{
+  position: absolute;
+  left: 20px;
+  top: 20px;
+}
+
+.abaixo{
+    margin-bottom: 40px;
+}
+
